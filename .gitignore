@@ -1,0 +1,13 @@
+# Visual Studio
+.vs
+.user
+.suo
+.sln.docstates
+.userosscache
+.sln.ide
+bin
+obj
+
+# Node  frontend
+node_modules
+dist
